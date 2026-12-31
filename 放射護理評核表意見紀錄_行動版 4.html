@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#133f47"><title>放射護理評核表意見紀錄</title>
+<style>
+:root{--ink:#163541;--sub:#506975;--teal:#006e65;--tint:#e5f5f1;--line:#d8e3e7;--border:#b9cad0;--white:#fff;--deep:#133f47;--r:16px;--shadow:0 2px 5px #213e4706;font:100%/1.55 -apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:#f1f6f7}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}button,input,textarea{color:inherit;font:inherit}button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:white;border:1px solid var(--border);padding:9px 15px;min-height:44px;border-radius:10px;font-size:.94rem;font-weight:650;touch-action:manipulation}button:active{transform:translateY(1px)}button:disabled{opacity:.55;cursor:default}input,textarea,button,summary{scroll-margin-bottom:145px}button:focus-visible,summary:focus-visible{outline:3px solid #319991;outline-offset:3px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}
+header{background:var(--deep);color:white}.wrap{width:min(1170px,94%);margin:auto}.top,.row,.between,.title,.actions,.status{display:flex;align-items:center;gap:10px}.between,.top,.title{justify-content:space-between}.top{min-height:70px}.brand{font-size:1.1rem;font-weight:700;letter-spacing:.05em}.brand svg{width:33px;height:33px;color:#95e5cf}.brand small{border-left:1px solid #ffffff50;margin-left:5px;padding-left:16px;color:#d9eeeb;font-size:.91rem;font-weight:500}
+header button{background:#ffffff0a;color:white;border:1px solid #ffffff50}.count{display:inline-grid;place-items:center;background:#ffffff22;padding:0 7px;border-radius:6px;font-size:.86rem}main{padding:28px 0 calc(132px + env(safe-area-inset-bottom))}.title{margin-bottom:21px;flex-wrap:wrap}h1{font-size:clamp(1.55rem,2.7vw,2rem);letter-spacing:.01em;line-height:1.35}h2{font-size:1.2rem;line-height:1.5;display:flex;align-items:center;gap:9px}h2 svg,.text{color:var(--teal)}h2 svg{height:23px;width:23px}h3{font-size:1rem}.muted,small,.tip{font-size:.9rem;color:var(--sub)}.title p{margin-top:6px}.title button{color:var(--teal);border-color:#a6c8c4}
+.layout{display:grid;grid-template-columns:minmax(320px, .92fr) minmax(0,1.7fr);align-items:start;gap:22px}.stack{display:grid;gap:18px;min-width:0}.card{background:white;border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);min-width:0}.intro{padding-bottom:16px;border-bottom:1px solid var(--line)}.intro p{margin-top:5px}
+label,.lbl{display:block;font-weight:620;font-size:.94rem;min-width:0}.mt{margin-top:15px}.req{color:#a24b28}.field{width:100%;min-width:0;max-width:100%;display:block;appearance:none;-webkit-appearance:none;background:#fff;font-size:1rem;line-height:1.45;min-height:46px;border:1px solid var(--border);border-radius:9px;padding:10px 12px;margin:6px 0 0;font-weight:400;box-shadow:inset 0 1px 1px #234d5a05}.field:focus{border-color:var(--teal);outline:3px solid #0c8c781d}.field::placeholder{color:#70838e;opacity:1}input[type=date]{height:46px;padding-right:8px}input::-webkit-date-and-time-value{text-align:left}textarea{resize:vertical;min-height:86px}.fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:13px}
+.units{display:grid;gap:9px;margin-top:8px}.unit{padding:12px 14px;justify-content:flex-start;gap:11px;text-align:left;border-color:var(--line);font-size:1rem}.radio,.box{border:1.5px solid #94aab1;display:grid;place-items:center;width:18px;height:18px;border-radius:50%;flex:none}.unit span:last-child{font-size:.93rem;margin-left:auto;color:var(--sub);font-weight:500}.unit[aria-pressed=true],.opt[aria-pressed=true]{background:var(--tint);border-color:#138778;color:#005e57}.unit[aria-pressed=true] .radio{border-color:var(--teal);background:white}.unit[aria-pressed=true] .radio:after{content:'';width:10px;height:10px;background:var(--teal);border-radius:50%}
+.meta{display:flex;align-items:center;gap:6px;color:#536c74;font-size:.88rem}.stat-head{font-variant-numeric:tabular-nums;font-size:.9rem}.stat-head b{color:var(--teal);font-size:1.4rem}.chart{display:flex;gap:3px;border-radius:6px;overflow:hidden;height:13px;margin:16px 0 14px}.legend{display:flex;flex-wrap:wrap;gap:7px 15px;font-size:.89rem}.legend span{display:inline-flex;align-items:center;gap:6px}.sw{height:10px;width:10px;border-radius:3px}.legend b{font-variant-numeric:tabular-nums}.stats summary,summary{cursor:pointer;font-weight:650;color:var(--teal);padding:11px 0;font-size:.93rem}.stats,.details{border-top:1px solid var(--line);margin-top:15px}.stats summary{padding-bottom:0}.stats[open] summary{padding-bottom:10px}.stats p{margin:8px 0 0}.stats table{width:100%;border-collapse:collapse;font-size:.875rem;text-align:center;font-variant-numeric:tabular-nums}.stats th,.stats td{padding:7px 1px;border-bottom:1px solid #e3ecee}.stats th:first-child,.stats td:first-child{text-align:left}.stats tr:last-child{font-weight:700;background:#eff7f6}.stats th{color:var(--sub);font-size:.81rem}.stats tr.hilite{color:var(--teal);font-weight:700}
+.stage{padding:19px 0;border-top:1px solid var(--line)}.stage:first-child{border:none}.stage:last-child{padding-bottom:0}.mark{display:inline-block;padding:4px 10px;border-radius:7px;background:#e0f3ef;color:#00675f;font-weight:700;font-size:1rem}.stage:nth-child(2) .mark{background:#e7f0fc;color:#24578a}.stage:nth-child(3) .mark{background:#eeeafa;color:#5e4989}.link{border:0;padding:5px 6px;background:transparent;color:var(--teal);font-size:.92rem;min-height:42px}.link svg{width:18px}.entry+.entry{margin-top:16px;padding-top:12px;border-top:1px dashed #b9cace}.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.opt{font-size:.9375rem;font-weight:520;gap:6px;min-height:44px;padding:8px 11px;border-color:#ccd9de;border-radius:9px}.box{width:16px;height:16px;border-radius:4px}.opt[aria-pressed=true] .box{background:var(--teal);border-color:var(--teal)}.opt[aria-pressed=true] .box:after{content:"";height:8px;width:4px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg);margin-bottom:2px}.entry details{margin-top:5px}.entry summary{display:inline-flex;align-items:center;gap:5px;list-style:none;padding:8px 2px;min-height:40px;color:var(--sub);font-size:.9rem}summary::-webkit-details-marker{display:none}.entry summary svg{width:16px}.entry details[open] summary svg{transform:rotate(180deg)}.entry details[open] summary{color:var(--teal)}.extra{background:#f3f8f8;border-radius:10px;padding:14px;display:grid;gap:11px}.donecount{color:var(--teal);font-size:.88rem;font-weight:650}.tip{display:flex;gap:9px;align-items:flex-start}.tip svg{margin-top:2px;width:18px}.foot{position:fixed;z-index:3;bottom:0;inset-inline:0;background:white;border-top:1px solid #ccdbdf;padding:12px 0 calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px #24485907}.foot .between{gap:12px}.primary{background:var(--teal);color:white;border-color:var(--teal)}.foot button{min-height:48px;font-size:1rem}.status{color:#46636a;font-size:.9rem;gap:7px}.status svg{color:var(--teal)}.bad,.status.bad svg{color:#a13923}.primary svg{width:19px}.danger{color:#9a362b}
+dialog{background:white;color:var(--ink);border:0;border-radius:18px;max-width:min(94vw,590px);width:100%;padding:22px;max-height:88dvh;overflow:auto;box-shadow:0 16px 60px #102a3044}dialog::backdrop{background:#09263280}dialog p{margin:10px 0;white-space:pre-line;overflow-wrap:anywhere}.dialogfoot{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:20px}.record{padding:15px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.record strong{display:block}.record p{margin:3px 0 8px;font-size:.9rem;color:var(--sub)}.record .actions{gap:8px;flex-wrap:wrap}.record button{padding:7px 11px}.record .danger{margin-left:auto}.toast{background:#153f46;color:white;border-radius:11px;position:fixed;left:50%;width:max-content;max-width:92vw;transform:translateX(-50%);bottom:calc(88px + env(safe-area-inset-bottom));padding:12px 20px;z-index:6;box-shadow:0 3px 12px #142d3833}.toast:empty,[hidden]{display:none!important}.banner{margin-bottom:14px;background:#fff4dd;color:#793d0f;padding:10px 15px;border:1px solid #eec88b;border-radius:10px}.printsheet{display:none}
+@media(hover:hover){button:hover{border-color:#359b90;background:#edf8f6;color:var(--teal)}.primary:hover{color:white;background:#005a54}.link:hover{background:#edf8f6}}
+@media(max-width:1040px){.layout{gap:16px;grid-template-columns: minmax(310px, .9fr) minmax(0,1.5fr)}.card{padding:17px}.wrap{width:95%}.opt{padding:8px 10px}.opts{gap:8px}.basics .fields{grid-template-columns:1fr}}
+@media(max-width:840px){.layout{grid-template-columns:100%;gap:15px}.stack{gap:15px}.wrap{width:min(94%,730px)}.units{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.unit{flex-direction:column;align-items:center;justify-content:center;gap:0;padding:9px 2px;font-size:1rem}.unit .radio{display:none}.unit span:last-child{margin:0;font-size:.88rem}.unit[aria-pressed=true] span:last-child{color:var(--teal)}.unit[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--teal)}.basics .fields{grid-template-columns:1fr 1fr}.chart{margin:10px 0;height:10px}.stats{margin-top:10px}.stats .muted{font-size:.89rem}.title{margin-bottom:15px}.top{min-height:62px}main{padding-top:19px}.brand small{display:none}.foot .between{flex-wrap:wrap}.sideTip{display:none}}
+@media(max-width:610px){.wrap{width:calc(100% - 28px)}.top{min-height:61px}.brand{font-size:1rem;letter-spacing:0;gap:6px}.brand svg{width:27px}.top button{font-size:.9rem;padding:7px 10px;min-height:42px;gap:5px}.top button svg{width:18px}.title{position:relative;display:block}.title h1{font-size:1.43rem;padding-right:83px}.title .muted{font-size:.88rem;margin-top:10px}.title button{position:absolute;right:0;top:-4px;font-size:.88rem;padding:7px 9px;min-height:39px;gap:3px}.title button svg{width:16px}.card{padding:15px;border-radius:13px}.fields{gap:10px}.basics .fields{grid-template-columns:minmax(0,1.18fr) minmax(0,1fr)}.field{padding:9px 9px}.mt{margin-top:11px}.unit{font-size:.92rem}.units{gap:5px}.unit span:last-child{font-size:.85rem}.intro{padding-bottom:10px}.intro p{font-size:.88rem}.stage{padding:12px 0 8px}.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.opt{padding:8px 2px;font-size:.885rem;gap:4px}.box{width:14px;height:14px}.stat-head b{font-size:1.22rem}.legend{gap:7px 12px}.foot{padding:7px 0 calc(8px + env(safe-area-inset-bottom))}.foot .actions{width:100%;gap:8px}.foot .actions button{flex:1;padding:8px 5px;font-size:.96rem;white-space:nowrap;min-height:45px}.foot .between{gap:5px}.status{font-size:.875rem}.status svg{width:16px;height:16px}.toast{bottom:calc(106px + env(safe-area-inset-bottom))}.printBtn{display:none}.fields.follow{grid-template-columns:1fr 1.1fr}dialog{padding:16px}.meta{font-size:.84rem}h2{font-size:1.1rem}.entry summary{min-height:44px}.stat-head{flex-wrap:wrap;gap:3px}}
+@media(max-width:381px){.opts{grid-template-columns:1fr 1fr}.title h1{font-size:1.23rem}.basics .fields,.fields.follow{grid-template-columns:1fr}.unit{font-size:.835rem}.unit span:last-child{font-size:.8rem}.top button svg{display:none}.card{padding:12px}.meta{font-size:.8rem}}
+@media print{body>*,.foot,dialog{display:none!important}body{background:white}.printsheet{display:block!important;white-space:pre-wrap;color:#111;font-size:11pt;overflow-wrap:anywhere;padding:8mm}.printsheet section{break-inside:avoid;margin:14px 0;border-top:1px solid #abb;padding-top:10px}.printsheet h1{font-size:18pt}.printsheet h2{font-size:13pt}}
+</style></head>
+<body>
+<noscript><div class="banner">目前是檔案預覽模式，無法填寫。請下載這個 HTML 檔，再以支援 JavaScript 的瀏覽器開啟。</div></noscript>
+<header><div class="wrap top"><div class="brand row"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="9" stroke-width="1.6"/><path d="M16 8v16M8 16h16" stroke-width="4.5"/></svg>放射護理<small>年度檢討會議</small></div>
+<button id="history"><i data-i="archive"></i>紀錄清單<span class="count" id="count">0</span></button></div></header>
+<main class="wrap"><div class="title"><div><h1>評核表意見紀錄</h1><p class="muted">新進訓練與進階評核 · 每個單位填寫一份</p></div><button id="new"><i data-i="plus"></i>新增紀錄</button></div>
+<p class="banner" role="alert" hidden id="warning"></p>
+<div class="layout"><aside class="stack">
+<section class="card basics"><h2><i data-i="building"></i>單位資料</h2>
+<div class="fields mt"><label>會議日期<input class="field" type="date" id="date" required></label><label>紀錄人<input class="field" id="writer" placeholder="姓名或代碼" maxlength="80" autocomplete="off"></label></div>
+<div class="lbl mt" id="unitTitle">填報單位 <span class="req">*</span></div><div class="units" id="units" role="group" aria-labelledby="unitTitle"></div>
+</section>
+<section class="card"><div class="between stat-head"><h2><i data-i="chart"></i>進階現況</h2><span class="meta">115 年 12 月</span></div>
+<div class="between mt stat-head"><strong id="scope">三單位合計</strong><span>在職 <b id="total">23</b> 人</span></div>
+<div class="chart" id="chart" aria-hidden="true"></div><div id="legend" class="legend"></div>
+<details class="stats"><summary>三單位人力對照表</summary><div id="comparison"></div><p class="muted">心導管室未滿一年、未滿三個月各 1 人。放射診斷科有 2 位到職約 2～3 個月的新人。以上 4 人未列職級。</p><p class="muted">三單位各自訓練，人力互不支援。</p></details>
+<details class="stats" id="fix"><summary>核對或更正本單位人數</summary><div id="adjust"></div></details>
+</section>
+<p class="tip sideTip"><i data-i="info"></i>此處顯示的是本次填報人數。修正只會影響本筆紀錄，其他單位的紀錄不會隨之更動。</p>
+</aside>
+<div class="stack"><section class="card"><div class="intro"><div class="between"><h2><i data-i="clip"></i>評核工具與單位意見</h2><span class="donecount" id="progress">0 / 3 階段</span></div><p class="muted">意見可複選。沒有使用經驗時，請單獨選「尚未使用」。</p></div><div id="forms"></div></section>
+<section class="card"><h2><i data-i="note"></i>會議結論與追蹤</h2>
+<label class="mt">會議結論<textarea id="decision" class="field" rows="3" placeholder="記下討論結果及待確認事項"></textarea></label>
+<div class="fields mt follow"><label>承辦人<input id="owner" class="field" placeholder="如需調整再填寫" maxlength="80"></label><label>預計回覆日期<input id="due" type="date" class="field"></label></div></section>
+<p class="tip"><i data-i="info"></i>儲存後可從「紀錄清單」開啟或匯出全部紀錄。資料僅存於本機瀏覽器，清除網站資料或使用無痕模式可能遺失紀錄。請勿輸入病人個資。</p>
+</div></div>
+</main>
+<footer class="foot"><div class="wrap between"><div class="status" id="state" role="status"></div><div class="actions"><button class="printBtn" id="print"><i data-i="print"></i>列印</button><button id="csv"><i data-i="download"></i>匯出本筆 CSV</button><button class="primary" id="save"><i data-i="save"></i>儲存紀錄</button></div></div></footer>
+<dialog id="list" aria-labelledby="listTitle"><div class="between"><h2 id="listTitle">本機紀錄清單</h2><button class="link" id="close" aria-label="關閉清單"><i data-i="x"></i></button></div><p class="muted">僅含已儲存的紀錄，尚未儲存的草稿請在主畫面匯出。</p><input type="search" id="filter" class="field" placeholder="搜尋單位、日期、紀錄人或表名" aria-label="搜尋紀錄"><div id="records"></div><div class="dialogfoot"><button id="all" class="primary"><i data-i="download"></i>匯出全部 CSV</button></div></dialog>
+<dialog id="ask" aria-labelledby="askTitle"><h2 id="askTitle"></h2><p id="askBody"></p><div class="dialogfoot" id="choices"></div></dialog>
+<div id="toast" role="status" class="toast"></div><div id="paper" class="printsheet"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const paths={archive:'M4 8v12h16V8 M2 4h20v4H2z M9 12h6',plus:'M12 5v14M5 12h14',building:'M3 21h18M5 21V4h14v17M10 21v-5h4v5M12 7v6M9 10h6',chart:'M4 20v-6h3v6zM11 20V9h3v11zM18 20V4h3v16z',clip:'M8 5H5v16h14V5h-3M9 3h6v4H9zM8 13l3 3 5-5',note:'M19 13v8H3V5h9M8 16l1-4 10-10 3 3-10 10z',lock:'M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3M12 15v2',info:'M12 3a9 9 0 1 0 .1 0M12 11v5M12 8v.2',print:'M6 8V3h12v5M6 18H3V9h18v9h-3M6 14h12v8H6zM17 11h1',download:'M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6',save:'M4 3h13l4 4v14H4zM8 3v6h8V3M8 21v-8h9v8',x:'M6 6l12 12M18 6 6 18',down:'M5 9l7 7 7-7',check:'M12 3a9 9 0 1 0 .1 0M8 12l3 3 5-6'};
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>';
+document.querySelectorAll('[data-i]').forEach(e=>e.outerHTML=icon(e.dataset.i));
+const names=['心導管室','周邊血管中心','放射診斷科'],roles=['RN1','RN2','RN3','RN4','未列職級'],base=[[0,1,7,0,2],[0,4,1,0,0],[2,3,0,1,2]],colors=['#5796d5','#159987','#285879','#8b73b9','#b3c3ca'],stages=['新人訓練','RN1 進階','RN2 進階'],opinions=['沿用','修訂原表','新增表單','待確認','尚未使用'];
+const sum=a=>a.reduce((n,v)=>n+v,0),aggregate=arr=>roles.map((_,j)=>arr.reduce((n,a)=>n+a[j],0)),clone=x=>JSON.parse(JSON.stringify(x));
+const fields=['date','writer','decision','owner','due'],key='radiology.review.202612.v1.',draftKey=key+'draft',savedKey=key+'saved.';
+const empty=()=>({form:'',votes:[],issue:'',suggest:''});
+function blank(){return {id:'',updated:'',date:'2026-12-31',writer:'',decision:'',owner:'',due:'',unit:-1,staff:clone(base),rows:stages.map(()=>[empty()])}}
+let data=blank(),saved=[],dirty=false,blocked=false,timer;
+function notify(s){clearTimeout(timer);$('toast').textContent=s;timer=setTimeout(()=>$('toast').textContent='',3400)}
+function status(msg,bad=false){$('state').classList.toggle('bad',bad);$('state').innerHTML=icon(bad?'info':'check');$('state').append(msg)}
+function warn(msg){$('warning').hidden=false;$('warning').textContent=msg}
+function failed(){blocked=true;status('本機儲存失敗，請匯出本筆 CSV',true);warn('瀏覽器未允許儲存，或本機空間不足。離開前請直接匯出本筆 CSV，改用一般瀏覽模式並允許網站儲存。')}
+function readList(){try{let out=[];for(let i=0;i<localStorage.length;i++){let k=localStorage.key(i);if(!k||!k.startsWith(savedKey))continue;try{let item=JSON.parse(localStorage.getItem(k));if(item&&item.id&&Array.isArray(item.rows))out.push(item)}catch{warn('有紀錄無法讀取，已略過。')}}saved=out.sort((a,b)=>b.updated.localeCompare(a.updated));$('count').textContent=saved.length}catch{failed()}}
+function updateStatus(){if(blocked){failed();return}if(dirty)status('草稿已自動儲存於本機');else status(data.id?'已存入本機紀錄清單':'本機儲存 · 尚未填寫')}
+function changed(){dirty=true;try{localStorage.setItem(draftKey,JSON.stringify({data,dirty}));blocked=false;if($('warning').textContent.startsWith('瀏覽器未允許'))$('warning').hidden=true;updateStatus()}catch{failed()}}
+function remember(){dirty=false;try{localStorage.setItem(draftKey,JSON.stringify({data,dirty}));updateStatus()}catch{failed()}}
+function button(txt,style,fn){const b=document.createElement('button');b.className=style;b.textContent=txt;b.onclick=fn;return b}
+function choose(title,body,choices){
+ return new Promise(resolve=>{const dialog=$('ask');$('askTitle').textContent=title;$('askBody').textContent=body;$('choices').replaceChildren();dialog.returnValue='cancel';for(const [v,txt,cls] of choices){$('choices').append(button(txt,cls||'',()=>dialog.close(v)))}dialog.onclose=()=>resolve(dialog.returnValue);dialog.showModal()})
+}
+function confirmChange(title,body,ok,style='primary'){return choose(title,body,[['cancel','取消'],['yes',ok,style]]).then(x=>x==='yes')}
+function displayStaff(){
+ const idx=data.unit,all=aggregate(data.staff),vals=idx<0?all:data.staff[idx];
+ $('scope').textContent=idx<0?'三單位合計':names[idx];$('total').textContent=sum(vals);
+ Array.from($('units').children).forEach((e,i)=>{e.setAttribute('aria-pressed',i===idx);e.lastChild.textContent=sum(data.staff[i])+' 人'});
+ $('chart').innerHTML=vals.map((x,j)=>x?'<span style="flex:'+x+';background:'+colors[j]+'"></span>':'').join('');
+ $('legend').innerHTML=roles.map((role,j)=>'<span><i class="sw" style="background:'+colors[j]+'"></i>'+role+' <b>'+vals[j]+'</b></span>').join('');
+ $('comparison').innerHTML='<table><thead><tr><th>單位</th>'+['在職','RN1','RN2','RN3','RN4','未列'].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+[...data.staff,all].map((a,i)=>'<tr class="'+(idx===i?'hilite':'')+'"><td>'+(names[i]||'合計')+'</td>'+[sum(a),...a].map(n=>'<td>'+n+'</td>').join('')+'</tr>').join('')+'</tbody></table>'
+}
+function drawAdjust(){
+ let k=data.unit,el=$('adjust');el.replaceChildren();if(k<0){el.textContent='請先選擇填報單位。';return}
+ const box=document.createElement('div');box.className='fields';el.append(box);
+ roles.forEach((r,j)=>{let [lab,input]=inputField(r,data.staff[k][j],()=>{});input.type='number';input.min='0';input.max='999';input.step='1';input.inputMode='numeric';input.oninput=()=>{if(input.value==='')return;let n=Math.min(999,Math.max(0,Math.floor(Number(input.value)||0)));if(n!==Number(input.value))input.value=n;data.staff[k][j]=n;displayStaff();changed()};input.onblur=()=>{input.value=data.staff[k][j]};box.append(lab)});
+ el.append(button('還原本單位原始人數','link',()=>{data.staff[k]=base[k].slice();displayStaff();drawAdjust();changed()}));
+}
+names.forEach((n,k)=>{let b=button('','unit',async()=>{if(data.unit===k)return;if(data.unit>=0&&(dirty||data.id)){if(!await confirmChange('更換填報單位？','這會將本筆意見改列至'+n+'，並還原預設人數。若要另填一份，請取消並選「新增紀錄」。','更換單位'))return;data.staff=clone(base)}data.unit=k;displayStaff();drawAdjust();changed()});b.innerHTML='<span class="radio"></span>'+n+'<span></span>';$('units').append(b)});
+function inputField(txt,val,fn,multi=false,placeholder=''){let lab=document.createElement('label'),input=document.createElement(multi?'textarea':'input');if(multi)input.rows=2;lab.textContent=txt;input.className='field';input.placeholder=placeholder;input.value=val;input.oninput=()=>{fn(input.value);changed()};lab.append(input);return [lab,input]}
+function vote(list,v){if(list.includes(v))return list.filter(x=>x!==v);if(v===4)return [4];return [...list.filter(x=>x!==4),v].sort()}
+function progress(){$('progress').textContent=data.rows.filter(group=>group.every(row=>row.votes.length)).length+' / 3 階段已選'}
+function renderEntry(box,k,entry,i){
+ const group=data.rows[k],part=document.createElement('div');part.className='entry';
+ if(group.length>1){const row=document.createElement('div');row.className='between';let small=document.createElement('small');small.textContent='表單 '+(i+1);row.append(small,button('移除此表','link danger',async()=>{if(await confirmChange('移除此表？',stages[k]+' · '+(entry.form||'表單 '+(i+1))+' 的意見和說明會一併移除。','移除','danger')){group.splice(i,1);drawForms();changed()}}));part.append(row)}
+ const [lab,input]=inputField('',entry.form,v=>entry.form=v,false,'填寫工具或評核表名稱');input.setAttribute('aria-label',stages[k]+' 第'+(i+1)+'張現有工具或表名');part.append(lab);
+ const buttons=document.createElement('div');buttons.className='opts';buttons.setAttribute('role','group');buttons.setAttribute('aria-label',stages[k]+'單位意見');part.append(buttons);
+ const more=document.createElement('details'),summary=document.createElement('summary'),extra=document.createElement('div');
+ extra.className='extra';more.append(summary,extra);part.append(more);
+ const [issue,issueBox]=inputField('使用時遇到的問題',entry.issue,v=>entry.issue=v,true,'例如，哪一個欄位不易評分？');
+ const [suggest,suggestBox]=inputField('建議修改或新增的內容',entry.suggest,v=>entry.suggest=v,true,'請寫下具體改法，或新增表單的用途與評核時機。');extra.append(issue,suggest);
+ function renderVotes(){Array.from(buttons.children).forEach((b,v)=>b.setAttribute('aria-pressed',entry.votes.includes(v)));const needs=entry.votes.some(x=>x===1||x===2);summary.innerHTML=icon('down')+(needs?'問題與修訂建議':'補充說明與建議');more.open=needs||Boolean(entry.issue||entry.suggest);progress()}
+ opinions.forEach((text,v)=>{const b=button(text,'opt',()=>{entry.votes=vote(entry.votes,v);renderVotes();changed()});const check=document.createElement('span');check.className='box';b.prepend(check);buttons.append(b)});
+ renderVotes();box.append(part);return input
+}
+function drawForms(){$('forms').replaceChildren();data.rows.forEach((group,k)=>{const box=document.createElement('section');box.className='stage';const h=document.createElement('div');h.className='between';const label=document.createElement('h3');label.className='mark';label.textContent=stages[k];
+ const b=button('加一張表','link',()=>{group.push(empty());drawForms();changed();let inputs=$('forms').children[k].querySelectorAll('.entry input');inputs[inputs.length-1].focus()});b.insertAdjacentHTML('afterbegin',icon('plus'));b.setAttribute('aria-label',stages[k]+'加一張表');h.append(label,b);box.append(h);group.forEach((entry,i)=>renderEntry(box,k,entry,i));$('forms').append(box)});progress()}
+function draw(){fields.forEach(id=>$(id).value=data[id]);displayStaff();drawAdjust();drawForms();$('save').innerHTML=icon('save')+(data.id?'更新紀錄':'儲存紀錄');updateStatus()}
+fields.forEach(id=>$(id).oninput=()=>{data[id]=$(id).value;changed()});
+
+function validate(){
+ if(data.unit<0){notify('請先選擇填報單位');$('units').firstChild.focus();return false}
+ if(!data.date){notify('請填寫會議日期');$('date').focus();return false}
+ if(data.due&&data.due<data.date){notify('回覆日期不能早於會議日期');$('due').focus();return false}return true
+}
+function save(){
+ if(!validate())return false;
+ try{
+ const item=clone(data);item.id=item.id||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);item.updated=new Date().toISOString();
+ const before=localStorage.getItem(savedKey+item.id);
+ if(data.id&&(!before||JSON.parse(before).updated!==data.updated)){notify('原紀錄已異動。請先匯出本筆，再從清單開啟最新版本。');return false}
+ localStorage.setItem(savedKey+item.id,JSON.stringify(item));data.id=item.id;data.updated=item.updated;blocked=false;remember();readList();$('save').innerHTML=icon('save')+'更新紀錄';notify(names[data.unit]+' · 已存入紀錄清單');return true
+ }catch{failed();notify('儲存未完成，請先匯出本筆 CSV');return false}
+}
+async function leaveDraft(){
+ if(!dirty)return true;
+ let what=await choose('目前的草稿尚未存入清單','是否先將目前內容存入本機紀錄清單？',[['cancel','取消'],['discard','放棄草稿','danger'],['save','先儲存','primary']]);
+ if(what==='save')return save();return what==='discard'
+}
+function loadRecord(next){data=clone(next);remember();draw();$('fix').open=false;window.scrollTo(0,0)}
+$('new').onclick=async()=>{if(await leaveDraft()){const item=blank();item.date=data.date||item.date;loadRecord(item);notify('已新增空白紀錄，請選擇單位')}};
+$('save').onclick=save;
+function summaryVotes(row){return row.votes.map(v=>opinions[v]).join('、')||'未填'}
+function searchText(item){return [names[item.unit],item.date,item.writer,item.owner,item.decision,...item.rows.flat().map(x=>x.form)].join(' ').toLowerCase()}
+function renderList(){
+ const q=$('filter').value.trim().toLowerCase();const entries=saved.filter(r=>searchText(r).includes(q));$('all').disabled=!saved.length;$('records').replaceChildren();
+ if(!entries.length){const p=document.createElement('p');p.textContent=saved.length?'找不到符合的紀錄。':'尚未儲存紀錄。填寫後，請按「儲存紀錄」。';$('records').append(p)}
+ entries.forEach(item=>{
+ const div=document.createElement('div'),strong=document.createElement('strong'),info=document.createElement('p'),ops=document.createElement('div');div.className='record';strong.textContent=names[item.unit]+'　'+item.date+(item.id===data.id?'（目前編輯）':'');info.textContent=(item.writer||'未填紀錄人')+' · '+item.rows.flat().length+' 張表 · 最後儲存 '+new Date(item.updated).toLocaleString('zh-TW',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+ ops.className='actions';ops.append(button('開啟','primary',async()=>{$('list').close();if(!await leaveDraft())return;readList();let now=saved.find(r=>r.id===item.id);if(now)loadRecord(now);else notify('此紀錄已不存在')}),button('匯出 CSV','',()=>download([item])),button('刪除','danger',async()=>{
+ let current=item.id===data.id;if(!await confirmChange('刪除本機紀錄？',names[item.unit]+'　'+item.date+(current?'\n此筆目前正在編輯，草稿也會一併刪除。':'')+'\n刪除後無法復原。','確認刪除','danger'))return;
+ try{localStorage.removeItem(savedKey+item.id);if(current){localStorage.removeItem(draftKey);loadRecord(blank())}readList();renderList()}catch{failed()}}));div.append(strong,info,ops);$('records').append(div)
+ })
+}
+$('history').onclick=()=>{readList();$('filter').value='';renderList();$('list').showModal()};$('filter').oninput=renderList;$('close').onclick=()=>$('list').close();
+function exportRows(items){
+ let out=[['紀錄編號','會議日期','單位','紀錄人','在職合計',...roles,'評核階段','表單序號','現有工具或表名','單位意見',...opinions,'使用時遇到的問題','建議增刪、改寫或新增的內容','會議結論','承辦人','預計回覆日期','最後儲存時間（臺灣）']];
+ items.forEach(item=>{const staff=item.staff[item.unit]||[];item.rows.forEach((group,k)=>group.forEach((r,j)=>{
+ out.push([item.id||'草稿',item.date,names[item.unit]||'未選單位',item.writer,staff.length?sum(staff):'',...(staff.length?staff:['','','','','']),stages[k],j+1,r.form,summaryVotes(r),...opinions.map((_,v)=>r.votes.includes(v)?1:0),r.issue,r.suggest,item.decision,item.owner,item.due,item.updated?new Date(item.updated).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}):''])
+ }))});return out
+}
+function quote(cell){let s=String(cell??'');if(/^[\s\u0000-\u001f]*[=+@\-＝＋＠－]/u.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
+function encodeCSV(items){return '\ufeff'+exportRows(items).map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n'}
+function download(items,all=false){
+ if(!items.length)return;
+ const url=URL.createObjectURL(new Blob([encodeCSV(items)],{type:'text/csv;charset=utf-8;'})),a=document.createElement('a');
+ a.href=url;a.download='放射護理評核意見_'+(all?'全部紀錄':(names[items[0].unit]||'未選單位')+'_'+items[0].date)+'.csv';
+ (document.querySelector('dialog[open]')||document.body).append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000)
+}
+$('csv').onclick=()=>download([data]);$('all').onclick=()=>{readList();download(saved,true)};
+function preparePrint(){let paper=$('paper');paper.replaceChildren();function block(tag,t){let el=document.createElement(tag);el.textContent=t;paper.append(el);return el}
+ block('h1','新進訓練與進階評核表意見紀錄');block('p',[data.date,names[data.unit]||'未選單位','紀錄人　'+data.writer].join('　'));
+ let a=data.staff[data.unit];if(a)block('p','在職 '+sum(a)+' 人　'+roles.map((v,i)=>v+' '+a[i]).join('　'));
+ data.rows.forEach((group,k)=>group.forEach((r,i)=>{const el=block('section','');const h=document.createElement('h2');h.textContent=stages[k]+'　'+(r.form||'未填表名');el.append(h,'單位意見　'+summaryVotes(r)+'\n問題　'+r.issue+'\n建議　'+r.suggest)}));
+ block('section','會議結論　'+data.decision+'\n承辦人　'+data.owner+'　　預計回覆日期　'+data.due)
+}
+window.addEventListener('beforeprint',preparePrint);$('print').onclick=()=>{preparePrint();window.print()};
+window.addEventListener('storage',e=>{if(e.key&&e.key.startsWith(savedKey)){readList();if($('list').open)renderList()}});
+try{localStorage.setItem(key+'test','1');localStorage.removeItem(key+'test');const raw=localStorage.getItem(draftKey);if(raw){const last=JSON.parse(raw);if(last.data&&last.data.rows.length===3&&last.data.staff.length===3){data=last.data;dirty=last.dirty}}}catch{failed()}
+readList();draw();
+</script></body></html>
